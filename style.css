@@ -5,7 +5,7 @@ body {
   color: white;
 }
 
-/* 🔍 Search */
+/* Search */
 header {
   padding: 15px;
   background: #222;
@@ -18,13 +18,13 @@ header input {
   border: none;
 }
 
-/* 🧱 Layout */
+/* Layout */
 .container {
   display: flex;
   flex-direction: column;
 }
 
-/* 🎬 Movie Details */
+/* Movie Details */
 .movie-details {
   position: relative;
 }
@@ -39,7 +39,7 @@ header input {
   left: 20px;
 }
 
-/* 🎞️ Movie List */
+/* Movie List */
 .movie-list {
   display: flex;
   overflow-x: auto;
@@ -54,7 +54,7 @@ header input {
   border-radius: 8px;
 }
 
-/* 💻 Desktop */
+/* Desktop */
 @media (min-width: 1024px) {
   .container {
     flex-direction: column;
