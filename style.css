@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #111;
+  color: white;
+}
+
+/* 🔍 Search */
+header {
+  padding: 15px;
+  background: #222;
+}
+
+header input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* 🧱 Layout */
+.container {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 🎬 Movie Details */
+.movie-details {
+  position: relative;
+}
+
+.movie-details img {
+  width: 100%;
+}
+
+.details-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+}
+
+/* 🎞️ Movie List */
+.movie-list {
+  display: flex;
+  overflow-x: auto;
+  padding: 10px;
+}
+
+.movie-item {
+  min-width: 120px;
+  margin-right: 10px;
+  background: #333;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* 💻 Desktop */
+@media (min-width: 1024px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .movie-list {
+    justify-content: center;
+  }
+}
